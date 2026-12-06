@@ -1,0 +1,6 @@
+{
+  "name": "Frame & Form — Photography & Design Portfolio",
+  "description": "An editorial portfolio showcasing remembered photography moments alongside curated digital and print design projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
